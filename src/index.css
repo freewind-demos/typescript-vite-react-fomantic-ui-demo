@@ -1,0 +1,42 @@
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #f5f7fa;
+  color: #1b1c1d;
+  font-family: Lato, 'Helvetica Neue', Arial, Helvetica, sans-serif;
+}
+
+button {
+  font: inherit;
+}
+
+.app-shell {
+  min-height: 100vh;
+  padding: 48px 20px 64px;
+  background:
+    radial-gradient(circle at top right, rgba(33, 186, 69, 0.12), transparent 24%),
+    linear-gradient(180deg, #ffffff 0%, #f5f7fa 100%);
+}
+
+.hero-grid {
+  margin-bottom: 32px;
+  align-items: center;
+}
+
+.hero-copy {
+  max-width: 520px;
+  line-height: 1.7;
+  font-size: 16px;
+}
+
+.dashboard-stats {
+  margin: 0 0 32px !important;
+  padding: 24px 0;
+}
+
+.code-preview {
+  margin: 0;
+  overflow-x: auto;
+  white-space: pre-wrap;
+  line-height: 1.6;
+}
